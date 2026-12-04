@@ -46,6 +46,5 @@ One has transcripts we can get as `.vtt` caption files. The other we'd get as au
 ## Sources
 - [Lex Fridman Podcast (official)](https://www.lexfridman.com/podcast)
 - [Shortform: Lex Fridman Podcast episode list](https://www.shortform.com/podcast/lex-fridman-podcast)
-- [Podcast namespace spec (`podcast:transcript`, `text/vtt`)](https://github.com/Podcastindex-org/podcast-namespace/blob/main/docs/1.0.md)
 - [Podcastrex: Darknet Diaries transcripts](https://podcastrex.com/shows/darknet-diaries/transcripts)
 - [Tapesearch: Darknet Diaries 175: Bayrob](https://www.tapesearch.com/episode/175-bayrob/axngB7zFJaZZLkzU9Gqi5P)
